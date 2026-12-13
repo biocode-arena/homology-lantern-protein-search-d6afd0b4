@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d6afd0b4b8367c1709e2e174649f418be63b78e0d24140e2d56d6a2b7ed78caf",
+  "bench": "homology",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T140031730226_homology_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-rosalind-astra",
+    "prompt_sha256": "8ce6a6b77748924e22ace725e82a03cf0ccb79bf230b0a5155ce8099640e8eaa",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Lantern Protein Search"
+}
